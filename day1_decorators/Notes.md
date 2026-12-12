@@ -9,10 +9,17 @@ a function tht returns another function as its output.
 Faliure modes 
 
 1. why was it invented 
-
+To dynamically wrap and extend a function's or class's behavior—like adding logging, caching, or authentication—without
+modifying its core source code.
 2. what assumptions it quietly makes 
+It assumes the wrapped object is callable and that intercepting its inputs, outputs, or execution timing will not violate
+the caller's expectations.
 3. where does it fail silently 
+Without @functools.wraps, a decorator overwrites the original function's __name__, docstring, and signature, quietly 
+breaking debugging tools, documentation generators, and framework introspection.
 4. what can replace it when it breaks? 
+Use explicit higher-order function calls (fn = wrapper(fn)) for dynamic runtime control, context managers (with) when
+5. wrapping a block of code rather than an entire function, or class inheritance/mixins when state and behavior become too complex to stack cleanly.
 
 Predictions on the working of the code 
 

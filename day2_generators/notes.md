@@ -1,6 +1,6 @@
 prediction: i think generators are about generating code in the use case when a exixsting function fails due to unforeseen 
 variables at play.
-correction: generators are like range where we are taking in something adding something to it and outputting something new 
+correction: generators are like range where we are taking in something adding something to it and outputting something new.
 
 Faliure modes 
 
